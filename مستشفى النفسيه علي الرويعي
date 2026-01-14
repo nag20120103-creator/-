@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>مستشفى النفسية علي الرويعي</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{font-family:Tahoma;background:#f5f7f9;margin:0}
+header{background:#1f6f8b;color:#fff;padding:20px;text-align:center}
+section{padding:20px;max-width:900px;margin:auto}
+h2{color:#1f6f8b}
+button{background:#289672;color:#fff;border:none;padding:12px 20px;font-size:16px}
+footer{background:#ddd;text-align:center;padding:10px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>منظومة مستشفى النفسية علي الرويعي</h1>
+<p>نظام رقمي متكامل لخدمات الصحة النفسية</p>
+</header>
+
+<section>
+<h2>عن المنظومة</h2>
+<p>
+منظومة رقمية تهدف إلى تنظيم خدمات الرعاية النفسية
+وتسهيل التواصل بين المرضى والإدارة الطبية.
+</p>
+
+<h2>تحميل التطبيق</h2>
+<button>تحميل التطبيق</button>
+
+<h2>تواصل معنا</h2>
+<p>البريد الإلكتروني: info@example.com</p>
+</section>
+
+<footer>
+© جميع الحقوق محفوظة
+</footer>
+
+</body>
+</html>
